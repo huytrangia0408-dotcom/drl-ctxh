@@ -3,5 +3,5 @@
   "https://www.facebook.com/profile.php?id=100064391331523": "https://www.facebook.com/ctsv.huit/posts/pfbid0h8A1jUBuBHywhbArw1TXy5fv8TKxJkB7mBvTxJ1RrHTVdaYQkP3Lg6kLCKesZfhXl",
   "Phòng CTSV HUIT": "https://www.facebook.com/ctsv.huit/posts/pfbid02HpvJaio5D1pY8WfngGSsUt3uvaGi3TTQY4wQ4i3br3KvF1iBubmm4vnn1d8UzA3Rl",
   "last_apify_check": 1798022328.6084576,
-  "Thư viện HUIT": "https://www.facebook.com/thuvienHUIT/posts/pfbid02AqK7Qn51QQTrJLDCE6TBzMoWLFqHwcEK4xPjCVEzCpSrzEWbTPbXY71u1xezvLXwl"
+  "Thư viện HUIT": "https://www.facebook.com/thuvienHUIT/posts/pfbid06oiPvxsSjUovt1oi29kzhMXrPV2ZFQwZjvKBRaqfbCHihNaa25HEDGpaaC124aVLl"
 }
